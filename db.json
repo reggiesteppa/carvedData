@@ -1,0 +1,142 @@
+{
+  "blog": [
+    { 
+        "id": "B1", 
+        "title": "Get out and kayak", 
+        "image": "assets/img/shutterstock_492010117.jpg",
+        "content": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Praesent facilisis ipsum sapien. Integer convallis ut erat et pharetra. In vitae pharetra turpis, nec aliquet elit. Nullam vitae enim viverra, ornare elit vitae, semper mi. Cras fringilla est mauris, sed euismod tortor auctor in. Donec ullamcorper vestibulum est, porttitor maximus dolor imperdiet vitae. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Ut lorem ipsum, molestie ac ullamcorper a, molestie ac tortor. Sed varius dolor ut lacus luctus, vitae eleifend magna lobortis.",
+        "bLink": "/blogDetail/B1" 
+    },
+    { 
+        "id": "B2", 
+        "title": "Off the beaten path", 
+        "image": "assets/img/shutterstock_1144915169.jpg",
+        "content": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Praesent facilisis ipsum sapien. Integer convallis ut erat et pharetra. In vitae pharetra turpis, nec aliquet elit. Nullam vitae enim viverra, ornare elit vitae, semper mi. Cras fringilla est mauris, sed euismod tortor auctor in. Donec ullamcorper vestibulum est, porttitor maximus dolor imperdiet vitae. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Ut lorem ipsum, molestie ac ullamcorper a, molestie ac tortor. Sed varius dolor ut lacus luctus, vitae eleifend magna lobortis.",
+        "bLink": "/blogDetail/B2" 
+    },
+    { 
+        "id": "B3", 
+        "title": "Interview with a climber", 
+        "image": "assets/img/shutterstock_152301839.jpg",
+        "content": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Praesent facilisis ipsum sapien. Integer convallis ut erat et pharetra. In vitae pharetra turpis, nec aliquet elit. Nullam vitae enim viverra, ornare elit vitae, semper mi. Cras fringilla est mauris, sed euismod tortor auctor in. Donec ullamcorper vestibulum est, porttitor maximus dolor imperdiet vitae. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Ut lorem ipsum, molestie ac ullamcorper a, molestie ac tortor. Sed varius dolor ut lacus luctus, vitae eleifend magna lobortis.",
+        "bLink": "/blogDetail/B3"
+    },
+    { 
+        "id": "B4", 
+        "title": "Young climbers", 
+        "image": "assets/img/shutterstock_701560540.jpg",
+        "content": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Praesent facilisis ipsum sapien. Integer convallis ut erat et pharetra. In vitae pharetra turpis, nec aliquet elit. Nullam vitae enim viverra, ornare elit vitae, semper mi. Cras fringilla est mauris, sed euismod tortor auctor in. Donec ullamcorper vestibulum est, porttitor maximus dolor imperdiet vitae. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Ut lorem ipsum, molestie ac ullamcorper a, molestie ac tortor. Sed varius dolor ut lacus luctus, vitae eleifend magna lobortis.",
+        "bLink": "/blogDetail/B4"
+    }    
+  ],
+  "shop": [
+    { 
+        "id": "S1", 
+        "product": "Heavy Climbers", 
+        "image": "assets/img/shutterstock_66842440.jpg",
+        "info": "Hardcore rugged climbing boots. Insulated but so comfortable. Ready to scale the tallest mountains",
+        "price": "240.00",
+        "type": "boots",
+        "sLink": "/shopDetail/S1" 
+    },
+    { 
+        "id": "S2", 
+        "product": "Elite Hikers", 
+        "image": "assets/img/shutterstock_222721876.jpg",
+        "info": "Elite lightweight hiking boots. Ready to handle the longest days on the trail. Step up to the Elite",
+        "price": "179.00",
+        "type": "boots",
+        "sLink": "/shopDetail/S2" 
+    },
+    { 
+        "id": "S3", 
+        "product": "Euro Hikers", 
+        "image": "assets/img/shutterstock_475046062.jpg",
+        "info": "Get this seasons new Euro Hiker from Carved Rck. Our Flagship boot is availabale in a wide rnge of colors. Order today before they are sold out",
+        "price": "140.00",
+        "type": "boots",
+        "sLink": "/shopDetail/S3" 
+    },
+    { 
+        "id": "S4", 
+        "product": "Icy Hot Hikers", 
+        "image": "assets/img/shutterstock_1121278055.jpg",
+        "info": "The newest from the Icy Hot boot brand. Get their newest model, ready to git the ground running",
+        "price": "275.00",
+        "type": "boots",
+        "sLink": "/shopDetail/S4" 
+    },
+    { 
+        "id": "S5", 
+        "product": "Megapack", 
+        "image": "assets/img/shutterstock_6170527.jpg",
+        "info": "Get a rugged backpack that can handle any conditions, the MegaPack",
+        "price": "280.00",
+        "type": "gear",
+        "sLink": "/shopDetail/S5" 
+    },
+    { 
+        "id": "S6", 
+        "product": "Assorted Climbing Clips", 
+        "image": "assets/img/shutterstock_362683778.jpg",
+        "info": "An assortment of climbing clips for all sorts of applications. Get them while available, great price",
+        "price": "19.99",
+        "type": "gear",
+        "sLink": "/shopDetail/S6" 
+    },
+    { 
+        "id": "S7", 
+        "product": "Hook and Hammer", 
+        "image": "assets/img/shutterstock_236845636.jpg",
+        "info": "Grab this combo of boot hooks and a cclimbing hammer. Fabulous deal",
+        "price": "89.99",
+        "type": "gear",
+        "sLink": "/shopDetail/S7" 
+    },
+    { 
+        "id": "S8", 
+        "product": "Little Red Helmet", 
+        "image": "assets/img/shutterstock_64998481.jpg",
+        "info": "Grab the old classic that started it all - The Little Red Helmet. The piece of gear that launched the Carved Rock company. Back in stock for a limited time",
+        "price": "129.99",
+        "type": "gear",
+        "sLink": "/shopDetail/S8" 
+    },
+    { 
+        "id": "S9", 
+        "product": "Blue Kayak", 
+        "image": "assets/img/shutterstock_441989509.jpg",
+        "info": "Get yourself a nice Blue Kayak. Brand new, in stock now",
+        "price": "199.00",
+        "type": "kayaks",
+        "sLink": "/shopDetail/S9" 
+    },
+    { 
+        "id": "S10", 
+        "product": "Sunburst Kayak", 
+        "image": "assets/img/shutterstock_495259978.jpg",
+        "info": "Get the brand new Sunbusrt Kayak, ready for all your adventures",
+        "price": "319.99",
+        "type": "kayaks",
+        "sLink": "/shopDetail/S10" 
+    },
+    { 
+        "id": "S11", 
+        "product": "Lime Kayak", 
+        "image": "assets/img/shutterstock_505989235.jpg",
+        "info": "The classic Lime Kayak is back in stock and on sale. Get it now and hit the water",
+        "price": "150.00",
+        "type": "kayaks",
+        "sLink": "/shopDetail/S11" 
+    },
+    { 
+        "id": "S12", 
+        "product": "Yellow Kayak", 
+        "image": "assets/img/shutterstock_621566756.jpg",
+        "info": "Stand out in the Yellow Kayal and find your happy place. Get it today before they are sold out",
+        "price": "179.00",
+        "type": "kayaks",
+        "sLink": "/shopDetail/S12" 
+    }       
+  ]
+}
